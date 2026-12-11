@@ -20,17 +20,14 @@ I speak Khmer, Thai and English. I studied Mathematics and Computer Science (Dat
 
 ## Experience
 
-**IT Programmer, MinebeaMitsumi** (Phnom Penh, May 2026 to present)
-- Built a Telegram leave system that reads requests in English and Khmer and routes them for approval.
-- Built a real-time factory dashboard for production lines, attendance and leave (NestJS, React, PostgreSQL).
-- Added retry queues, backups and Grafana monitoring to keep both systems reliable.
+**IT Programmer, MinebeaMitsumi** (Phnom Penh, May 2026 to present)<br>
+I develop systems that help improve daily work in manufacturing.
 
-**AI Engineer, Max Savings** (Bangkok, Aug 2025 to Apr 2026, intern then staff)
-- Built a document chatbot using hybrid search (RAG) with .NET and Blazor.
-- Cut response time from about 850 ms to under 100 ms with caching and question detection.
+**AI Engineer, Max Savings** (Bangkok, Aug 2025 to Apr 2026)<br>
+I built an AI chatbot for the company’s business use.
 
-**Full Stack Developer Intern, Biomass Exchange** (Bangkok, Feb to May 2025)
-- Built a Go email notification system with 14 automated emails in Thai and English.
+**Full Stack Developer Intern, Biomass Exchange** (Bangkok, Feb to May 2025)<br>
+I built a notification system that sends email updates to users of a web app.
 
 ## Featured projects
 
@@ -47,17 +44,25 @@ I speak Khmer, Thai and English. I studied Mathematics and Computer Science (Dat
 
 ## Tech stack
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=cs,py,ts,js,go,java,php,c,cpp,r,dart&perline=9" alt="cs,py,ts,js,go,java,php,c,cpp,r,dart" />
+**Programming languages**<br>
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,php,java,c,cpp,go,dart&perline=10" alt="py,ts,js,cs,php,java,c,cpp,go,dart" /><br>
+SQL
 
-**Frontend and mobile**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,flutter&perline=9" alt="react,nextjs,tailwind,bootstrap,flutter" />
+**Web and frameworks**<br>
+<img src="https://skillicons.dev/icons?i=react,nestjs,nodejs,dotnet,htmx,flutter,tailwind,bootstrap,html,css&perline=10" alt="react,nestjs,nodejs,dotnet,htmx,flutter,tailwind,bootstrap,html,css" /><br>
+Blazor WebAssembly, SignalR, Socket.IO
 
-**Backend and databases**<br>
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,fastapi,postgres,mysql,mongodb,redis,prisma,supabase&perline=9" alt="dotnet,nodejs,nestjs,fastapi,postgres,mysql,mongodb,redis,prisma,supabase" />
+**Databases**<br>
+<img src="https://skillicons.dev/icons?i=postgres,prisma,redis,mysql,mongodb,sqlite&perline=10" alt="postgres,prisma,redis,mysql,mongodb,sqlite" /><br>
+Microsoft SQL Server, Qdrant
 
-**Tools and platforms**<br>
-<img src="https://skillicons.dev/icons?i=git,docker,nginx,grafana,prometheus,githubactions,azure,ubuntu,raspberrypi,figma&perline=9" alt="git,docker,nginx,grafana,prometheus,githubactions,azure,ubuntu,raspberrypi,figma" />
+**AI and machine learning**<br>
+<img src="https://skillicons.dev/icons?i=sklearn&perline=10" alt="sklearn" /><br>
+RAG, NLP, Ollama (local LLMs), K-Means, Decision Tree, XGBoost
+
+**Other tools**<br>
+<img src="https://skillicons.dev/icons?i=docker,ubuntu,nginx,grafana,prometheus,raspberrypi,githubactions,git,github,postman,figma&perline=10" alt="docker,ubuntu,nginx,grafana,prometheus,raspberrypi,githubactions,git,github,postman,figma" /><br>
+Telegram Bot API, Azure DevOps, xUnit, Spark, Pandas, NumPy, Matplotlib, Streamlit
 
 ## GitHub activity
 
