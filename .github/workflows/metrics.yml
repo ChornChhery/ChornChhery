@@ -24,5 +24,3 @@ jobs:
           plugin_topics: yes
           plugin_topics_mode: icons
           plugin_topics_limit: 0
-          plugin_pagespeed: yes
-          plugin_pagespeed_url: https://chornchhery.github.io/Resume/
