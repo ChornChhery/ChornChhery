@@ -12,7 +12,7 @@
 
 ## About me
 
-I'm an IT Programmer at MinebeaMitsumi in Phnom Penh, with a background in AI engineering and full-stack development. I like building practical programs that solve real problems, and keeping them running reliably.
+I'm an IT Programmer at MinebeaMitsumi in Phnom Penh, with a background in AI engineering and full-stack developer. I like building practical programs that solve real problems, and keeping them running reliably.
 
 I speak Khmer, Thai and English. I studied Mathematics and Computer Science (Data Science) at Prince of Songkla University, Pattani Campus.
 
